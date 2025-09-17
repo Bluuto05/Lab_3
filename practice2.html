@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Update Page</title>
+  <link rel="stylesheet" href="styles2.css">
+</head>
+<body>
+  <h1>CSS Update Page</h1>
+
+  <div class="controls">
+    <div class="control-group">
+      <label for="colorInput">Text Color:</label>
+      <input type="color" id="colorInput">
+      <span id="colorValue">#000000</span>
+    </div>
+
+    <div class="control-group">
+      <label for="widthInput">Text Width:</label>
+      <input type="range" id="widthInput" min="100" max="800" value="300">
+      <span id="widthValue">300px</span>
+    </div>
+
+    <div class="control-group">
+      <label for="sizeInput">Text Size:</label>
+      <input type="range" id="sizeInput" min="12" max="72" value="16">
+      <span id="sizeValue">16px</span>
+    </div>
+  </div>
+
+  <div id="textContainer">
+    <p id="modifiableText">
+      This is the text you can modify using the controls above. Try changing the color, width, and font size!
+    </p>
+  </div>
+
+  <script src="practice2.js"></script>
+</body>
+</html>

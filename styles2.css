@@ -1,0 +1,48 @@
+body {
+    background-color: #F7E1D7;
+    color: #5A6668;
+    font-family: 'Poppins', Arial, sans-serif;
+    margin: 20px;
+}
+
+h1   {
+    color: #4a5759;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.controls {
+  background-color: #fff;
+  padding: 15px;
+  border: 1px solid #ddd;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.control-group {
+  margin-bottom: 12px;
+}
+
+label {
+  display: inline-block;
+  width: 100px;
+}
+
+input[type="range"] {
+  width: 200px;
+}
+
+#textContainer {
+  background-color: #fff;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 300px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+#modifiableText {
+  color: black;
+  margin: 0;
+}

@@ -1,0 +1,51 @@
+/* Import font */
+@import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap');
+
+body {
+    font-family: 'Comic Neue', cursive, sans-serif;
+    background-color: #F7E1D7;
+    color: #5A6668; /* normal green text */
+    margin: 40px;
+}
+
+/* Page title style */
+h1 {
+    color: #c87a8a; /* darker pink */
+    font-weight: 700;
+    font-size: 2.5em;
+    margin-bottom: 30px;
+}
+
+/* Paragraph styling */
+p {
+    font-size: 1.1em;
+    margin-bottom: 20px;
+}
+
+/* Links styling */
+a {
+    color: #EDAFB8; /* link color */
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1em;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #c87a8a; /* darker pink on hover */
+    text-decoration: underline;
+}
+
+/* Optional: add a subtle hover background effect for links */
+a:hover {
+    background-color: rgba(237, 175, 184, 0.2);
+    border-radius: 6px;
+    padding: 2px 6px;
+}
+
+/* Make sure line breaks keep some spacing */
+br {
+    margin-bottom: 8px;
+    display: block;
+}
+
